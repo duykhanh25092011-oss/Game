@@ -1,0 +1,12 @@
+{
+  "name": "hoc-vien-nhan-gia-online",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer WebSocket server for Hoc Vien Nhan Gia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
